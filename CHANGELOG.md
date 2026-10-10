@@ -1,3 +1,11 @@
+# Unreleased
+
+- tikv-jemalloc-sys: the `background_threads` feature no longer puts
+  `background_thread:true` into the default `malloc_conf` on targets that
+  don't support background threads, which now include Apple targets. jemalloc
+  rejected the option there, its initialization never completed, and every
+  allocation took a global lock.
+
 # 0.7.0 - 2026-05-25
 
 - Reverse order of MAKEFLAGS priority (#152)
