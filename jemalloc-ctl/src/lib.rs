@@ -89,6 +89,7 @@ mod macros;
 #[cfg(doctest)]
 mod compile_fail;
 
+pub mod arena;
 pub mod arenas;
 pub mod config;
 mod error;
