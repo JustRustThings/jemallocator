@@ -123,6 +123,10 @@ pub const fn MALLOCX_ARENA(a: usize) -> c_int {
     (a as c_int).wrapping_add(1).wrapping_shl(20)
 }
 
+/// Arena index that operates on all arenas when used in `arena.<i>.*` keys, or
+/// sums statistics over all arenas in `stats.arenas.<i>.*` keys.
+pub const MALLCTL_ARENAS_ALL: usize = 4096;
+
 extern "C" {
     /// Allocates `size` bytes of uninitialized memory.
     ///
