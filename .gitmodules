@@ -1,4 +1,4 @@
 [submodule "jemalloc-sys/jemalloc"]
 	path = jemalloc-sys/jemalloc
-	url = https://github.com/tikv/jemalloc
-	branch = 5.4.x
+	url = https://github.com/JustRustThings/jemalloc
+	branch = stuff-5.4.0
